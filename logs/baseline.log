@@ -1,0 +1,13 @@
+====================
+Starting baseline training: Thu Aug 14 01:30:20 AM UTC 2025
+Hostname: cursor
+Workspace: /workspace
+Log file: /workspace/logs/baseline.log
+Report file: /workspace/reports/baseline_results.md
+====================
+Cloning ACT repository to /home/ubuntu/Projects/Research/Aloha/ACT
+Cloning into '/home/ubuntu/Projects/Research/Aloha/ACT'...
+Running training command: python train.py --config configs/aloha_baseline.yaml --output_dir outputs/baseline
+/workspace/run_baseline_training.sh: line 69: python: command not found
+❌ Baseline training FAILED (exit code 127) at Thu Aug 14 01:30:20 AM UTC 2025
+Report written to /workspace/reports/baseline_results.md
